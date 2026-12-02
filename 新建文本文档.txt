@@ -1,0 +1,88 @@
+/*******************************************************************************************/
+/* Created time: 2023-11-20
+/*
+/* Created by: Qt 5.12.12 And Microsoft Visual Studio Enterprise 2015 14.0.25431.01 Update 3
+/*
+/* Introduce: DieBonder Subsystem Display Information Center Of DieBonder System Interface
+/*******************************************************************************************/
+#pragma once
+#include "json/json.h"
+// windows
+#include <winsock2.h>
+#include <windows.h>
+#include <atlstr.h>
+#include <corecrt_io.h>
+#include <tlhelp32.h>
+#include <ShlObj.h> 
+#include <tchar.h>
+
+
+
+
+//C++标准库
+#include <memory>
+
+//QT
+#include <QtWidgets/QApplication>
+#include <QtWidgets/QCheckBox>
+#include <QtWidgets/QComboBox>
+#include <QCloseEvent>
+#include <QDir>
+#include <QtWidgets/QDialog>
+#include <QDateTime>
+#include <QDebug>
+#include <QtWidgets/QDialogButtonBox>
+#include <QEvent>
+#include <QFile>
+#include <QFuture>
+#include <QFileInfo>
+#include <QFontMetrics>
+#include <QtWidgets/QInputDialog>
+#include <QJsonDocument>
+#include <QJsonObject>
+#include <QJsonArray>
+#include <QtWidgets/QLabel>
+#include <QtWidgets/QListWidget>
+#include <QtWidgets/QMessageBox>
+#include <QtWidgets/QMainWindow>
+#include <QPainter>
+#include <QPixmap>
+#include <QPointer>
+#include <QtWidgets/QPushButton>
+#include <QtWidgets/QProgressBar>
+#include <QReadWriteLock>
+#include <QRandomGenerator>
+#include <QRegularExpression>
+#include <QStandardItemModel>
+#include <QString>
+#include <QtWidgets/Qsplitter>
+#include <QSettings>
+#include <QtWidgets/QScrollArea>
+#include <QtWidgets/QStyleFactory>
+#include <QtWidgets/QStackedWidget>
+#include <QT>
+#include <QTimer>
+#include <QtWidgets/QTabBar>
+#include <QTextCodec>
+#include <QtWidgets/QVBoxLayout>
+#include <QtWidgets/QWidget>
+#include <QWaitCondition>
+#include <QtWidgets/QMainWindow>
+#include <QtWidgets/QApplication>
+#include <QtConcurrent/QtConcurrentRun>
+
+
+#include "..\\SerialComm\\SerialCommExp.h"
+#include "..\\BaseDll\\AppPath.h"
+#include "..\\BaseDll\\JsonFile.h"
+
+#ifdef _DEBUG
+#pragma comment(lib,"..\\X64\\Debug\\SerialComm.lib")
+#pragma comment(lib, "x64/debug/json_vc14_libmtd.lib") 
+#pragma comment(lib,"..\\X64\\Debug\\BaseDll.lib")
+#else
+#pragma comment(lib,"..\\X64\\Release\\SerialComm.lib")
+#pragma comment(lib, "x64/release/json_vc14_libmt.lib")  
+#pragma comment(lib,"..\\X64\\Release\\BaseDll.lib")
+#endif
+
